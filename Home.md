@@ -1,2 +1,2 @@
-#Welcome to the intro_git wiki!
+# Welcome to the intro_git wiki!
 
